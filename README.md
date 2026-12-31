@@ -2,7 +2,7 @@
 
 ## Hallo 👋
 
-Ich baue Regler und Werkzeuge für **Zendure SolarFlow**: Nulleinspeisung, Dashboard, Konfigurator. Läuft auf dem Raspberry Pi, unter Windows und macOS, auf dem ESP32 und als Android-App. Alles Open Source (MIT), mit Anleitung auf Deutsch.
+Mein Speicher soll sich selbst regeln. Daraus ist **ZEN ONE** geworden, mit Regler, Dashboard und Konfigurator für **Zendure SolarFlow**. Es läuft auf dem Raspberry Pi, unter Windows und macOS, auf dem ESP32 und als Android-App. Alles Open Source (MIT), mit Anleitung auf Deutsch.
 
 ## Projekte
 
