@@ -1,5 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="3IUN" width="720"></p>
 
+<p align="center">
+<a href="https://github.com/3IUN/zen-one/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-ZEN%20ONE-5fd4c4?style=for-the-badge" alt="Download"></a>
+<a href="https://github.com/3IUN/zen-one/wiki"><img src="https://img.shields.io/badge/%F0%9F%93%96%20Wiki-ZEN%20ONE-5aa9ff?style=for-the-badge" alt="Wiki ZEN ONE"></a>
+<a href="https://github.com/3IUN/zendure-shelly-suite-addon-mqtt/wiki"><img src="https://img.shields.io/badge/%F0%9F%93%96%20Wiki-MQTT--Add--on-ffd25a?style=for-the-badge" alt="Wiki MQTT-Add-on"></a>
+</p>
+
 ## Hallo 👋
 
 Mein Speicher soll sich selbst regeln. Daraus ist **ZEN ONE** geworden, mit Regler, Dashboard und Konfigurator für **Zendure SolarFlow**. Es läuft auf dem Raspberry Pi, unter Windows und macOS, auf dem ESP32 und als Android-App. Alles Open Source (MIT), mit Anleitung auf Deutsch.
@@ -41,6 +47,28 @@ Regler ohne Shelly-Script, in vier Varianten: ESP32, Raspberry Pi, Windows und T
 **Technik:** Node.js (TypeScript) · Arduino C++ · Java · Python · MQTT
 
 **Fehler oder Wunsch?** Ein [Issue](https://github.com/3IUN/zen-one/issues) hilft am meisten. Im Konfigurator gibt es dafür unten „Hilfe & Bug melden“, das den Bericht gleich vorbereitet.
+</td>
+</tr>
+</table>
+
+
+## 📖 Wiki: Wissen zum Nachschlagen
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**ZEN ONE** – [zum Wiki](https://github.com/3IUN/zen-one/wiki)
+
+- [Befehle je Gerät](https://github.com/3IUN/zen-one/wiki/Befehle-je-Ger%C3%A4t): SolarFlow, Hyper, AIO, Hub, Ace – jeder Befehl mit Erklärung
+- [Cloud-Anbindung](https://github.com/3IUN/zen-one/wiki/Cloud-Anbindung): zwei Konten, Fehlersuche, D0-Zähler über die Cloud
+</td>
+<td width="50%" valign="top">
+
+**MQTT-Add-on** – [zum Wiki](https://github.com/3IUN/zendure-shelly-suite-addon-mqtt/wiki)
+
+- [Einrichtung](https://github.com/3IUN/zendure-shelly-suite-addon-mqtt/wiki/Einrichtung) und [Controller anbinden](https://github.com/3IUN/zendure-shelly-suite-addon-mqtt/wiki/Controller-anbinden)
+- [Befehle je Gerät](https://github.com/3IUN/zendure-shelly-suite-addon-mqtt/wiki/Befehle-je-Ger%C3%A4t), [Broker und Hyper-Umstellung](https://github.com/3IUN/zendure-shelly-suite-addon-mqtt/wiki/Broker-und-Hyper-Umstellung), [Fehlersuche](https://github.com/3IUN/zendure-shelly-suite-addon-mqtt/wiki/Fehlersuche)
 </td>
 </tr>
 </table>
