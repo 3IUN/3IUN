@@ -75,5 +75,5 @@ Regler ohne Shelly-Script, in vier Varianten: ESP32, Raspberry Pi, Windows und T
 
 ---
 
-<sub>Der Controller und das Add-on bauen auf den Scripts von surfer1264 auf. Danke dafür.<br>
+<sub>
 Verwendet die Shelly Multi Device Suite von surfer1264 (MIT-Lizenz) · Repository: <a href="https://github.com/surfer1264/Zendure-Stuff">https://github.com/surfer1264/Zendure-Stuff</a> · Doku: <a href="https://surfer1264.github.io/Zendure-Stuff/">https://surfer1264.github.io/Zendure-Stuff/</a></sub>
